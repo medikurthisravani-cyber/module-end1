@@ -1,0 +1,110 @@
+/* ===== GENERAL ===== */
+body {
+  font-family: 'Roboto', sans-serif;
+  scroll-behavior: smooth;
+  transition: background-color 0.3s, color 0.3s;
+  background-color: #edf0624f;
+  color: #e478ff;
+  margin: 0;
+  padding: 0;
+}
+
+.text-color { color: #2522ee; }
+.bg-btn { background-color: #f3ef15; color: #212529; border-radius: 8px; transition:0.3s; }
+.bg-btn:hover { background-color: #fffdfbf8; transform: translateY(-2px); }
+
+/* ===== NAVBAR ===== */
+.navbar { background-color: #fca06a !important; }
+.navbar .navbar-brand { font-weight:700; color:#fff; }
+.navbar .nav-link { color:#fff !important; margin-left:10px; transition:0.3s; }
+.navbar .nav-link:hover { color:#f39c12 !important; }
+.navbar .nav-link i { font-size:1.3rem; transition:0.3s; }
+
+/* ===== HERO ===== */
+.main {
+  padding-top: 50px;
+  padding-bottom: 60px;
+  background: linear-gradient(135deg,#12f3f3,#f1c40f);
+  color: #080808;
+  border-radius: 15px;
+}
+.main h2 { font-size: 2.5rem; font-weight:700; line-height:1.2; }
+.hrline { border-top:3px solid #fff; width:25%; margin:15px 0; }
+.main .image img { border-radius:10px; transition:0.3s; }
+.main .image img:hover { transform: scale(1.05); }
+
+/* ===== ANIMATIONS ===== */
+.animate-up { opacity:0; transform:translateY(20px); animation: fadeInUp 1s forwards; }
+.animate-right { opacity:0; transform:translateX(50px); animation: fadeInRight 1s forwards; animation-delay:0.5s; }
+@keyframes fadeInUp { to { opacity:1; transform:translateY(0); } }
+@keyframes fadeInRight { to { opacity:1; transform:translateX(0); } }
+
+/* ===== SECTIONS ===== */
+section { padding:80px 0; border-radius:12px; transition:0.3s; }
+.about-section { background: linear-gradient(135deg,#fef9f0,#fdebd0); color:#212529; }
+.skills-section { background: linear-gradient(135deg,#2b90d8,#0d4f7a); color:#212529; }
+.portfolio-section { background: linear-gradient(135deg,#e8f8f5,#d1f2eb); color:#212529; }
+#resume { background: linear-gradient(135deg,#f9e79f,#f7dc6f); color:#212529; }
+.testimonials-section { background: linear-gradient(135deg,#fadbd8,#f5b7b1); color:#212529; }
+.contact-section { background: linear-gradient(135deg,#d5f5e3,#a9dfbf); color:#212529; }
+footer { background-color:#212529; color:#fff; padding:20px 0; text-align:center; }
+
+/* ===== ABOUT ===== */
+.about-section h2, .skills-section h2, .portfolio-section h2, .testimonials-section h2, .contact-section h2, #resume h2 {
+  font-size:2rem; font-weight:700; margin-bottom:20px;
+}
+.about-section p, .skills-section p { font-size:1rem; line-height:1.6; margin-bottom:15px; }
+.about-section img { border-radius:12px; box-shadow:0 4px 10px rgba(0,0,0,0.1); }
+
+/* ===== SKILLS ===== */
+.skills-section h5 { font-weight:600; margin-bottom:10px; }
+.skills-section ul { padding-left:20px; list-style-type:disc; }
+.skills-section ul li { margin-bottom:8px; }
+
+/* ===== PORTFOLIO ===== */
+.portfolio-card { border-radius:12px; overflow:hidden; transition:0.3s; box-shadow:0 4px 15px rgba(0,0,0,0.1);}
+.portfolio-card img { width:100%; height:auto; transition:0.3s; }
+.portfolio-card:hover img { transform: scale(1.05); }
+.portfolio-card .btn { margin-top:10px; }
+
+/* ===== RESUME ===== */
+#resume ul li { position:relative; padding-left:30px; margin-bottom:20px; }
+#resume ul li::before { content:""; position:absolute; left:0; top:6px; width:12px; height:12px; background-color:#f39c12; border-radius:50%; }
+#resume ul li h5 { font-weight:600; margin-bottom:5px; }
+#resume ul li p { margin:0; font-size:0.95rem; line-height:1.4; }
+
+/* ===== TESTIMONIALS ===== */
+.testimonial-card { background-color:#fff; border-radius:12px; padding:20px; text-align:center; box-shadow:0 4px 10px rgba(0,0,0,0.1); transition:0.3s; }
+.testimonial-card:hover { transform: translateY(-5px); box-shadow:0 6px 20px rgba(0,0,0,0.2);}
+.testimonial-card img { width:60px; height:60px; border-radius:50%; margin-bottom:15px; }
+.testimonial-card .stars i { color:#f39c12; margin-right:2px; }
+
+/* ===== CONTACT ===== */
+.contact-section form .form-control { margin-bottom:15px; border-radius:8px; }
+.contact-section .btn { margin-top:10px; }
+
+/* ===== DARK MODE ===== */
+body.dark-mode { background-color:#111; color:#e0e0e0; }
+body.dark-mode .main { background: linear-gradient(135deg,#333,#555); color:#f39c12; }
+body.dark-mode .about-section,
+body.dark-mode .skills-section,
+body.dark-mode .portfolio-section,
+body.dark-mode #resume,
+body.dark-mode .testimonials-section,
+body.dark-mode .contact-section { background-color:#1a1a1a; color:#e0e0e0; }
+body.dark-mode footer { background-color:#111; }
+
+/* ===== DARK MODE TOGGLE ===== */
+.dark-toggle {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  padding:10px 15px;
+  border:none;
+  border-radius:50%;
+  background:#f39c12;
+  color:#212529;
+  font-size:1.2rem;
+  cursor:pointer;
+  z-index:1000;
+}
